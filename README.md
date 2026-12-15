@@ -27,6 +27,8 @@ Check out the complete [Bill of Materials](https://github.com/Wishlessme/ESP-Van
 <img width="537" height="460" alt="image" src="https://github.com/user-attachments/assets/a5d9756c-8a5f-4307-bb6b-77ade269d414" />
 <img width="537" height="460" alt="image" src="https://github.com/user-attachments/assets/b6f4c471-3927-41cc-9321-a471b90c584c" />
 <img width="537" height="460" alt="image" src="https://github.com/user-attachments/assets/e098e8af-ecd3-4f49-944a-aae05697b05b" />
+<img width="636" height="514" alt="image" src="https://github.com/user-attachments/assets/394c9521-c015-4a65-b604-36fbe89a3b7a" />
+<img width="636" height="514" alt="image" src="https://github.com/user-attachments/assets/a1c4bb48-aed2-4a55-88f2-f7215edcbae9" />
 
 
 
