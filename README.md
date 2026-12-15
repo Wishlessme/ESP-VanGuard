@@ -18,6 +18,13 @@ The ESP Vanguard is a compact, USB-C mesh communication node driven by the ESP32
 ## Bill of Materials
 Check out the complete [Bill of Materials](https://github.com/Wishlessme/ESP-VanGuard/blob/main/ESP_VanGuard_BOM.xlsx) for a full breakdown of part numbers and costs.
 ---
+## Hardware & Manufacturing
+* [Download PCB Gerber Package (ZIP)](https://github.com/Wishlessme/ESP-VanGuard/blob/main/ESP_VanGuard_v1_PCB.zip)
+
+
+
+
+
 
 ## Getting Started
 
