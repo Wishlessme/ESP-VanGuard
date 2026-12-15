@@ -15,9 +15,8 @@ The ESP Vanguard is a compact, USB-C mesh communication node driven by the ESP32
 
 ---
 
-## Bill of Materials (BOM)
-
-*(Share your BOM details whenever you're ready, and I can format it directly into this section or help you create a dedicated `BOM.md` or CSV file in your repository!)*
+## Bill of Materials
+Check out the complete [Bill of Materials](./ESP_Vanguard_BOM.xlsx) for a full breakdown of part numbers and costs.
 
 ---
 
