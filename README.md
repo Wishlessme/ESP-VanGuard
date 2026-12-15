@@ -22,6 +22,12 @@ Check out the complete [Bill of Materials](https://github.com/Wishlessme/ESP-Van
 * [Download PCB Gerber Package (ZIP)](https://github.com/Wishlessme/ESP-VanGuard/blob/main/ESP_VanGuard_v1_PCB.zip)
  ## Schematic Preview
 ![ESP-VanGuard Schematic](./SCH_Schematic1_1-P1_2026-12-15%20(1).png)
+<img width="537" height="460" alt="image" src="https://github.com/user-attachments/assets/9a5e2140-9763-4b2c-adb8-1ad1de69f6bb" />
+<img width="537" height="460" alt="image" src="https://github.com/user-attachments/assets/502a2d64-dc82-4895-8db0-23244f1ce486" />
+<img width="537" height="460" alt="image" src="https://github.com/user-attachments/assets/a5d9756c-8a5f-4307-bb6b-77ade269d414" />
+<img width="537" height="460" alt="image" src="https://github.com/user-attachments/assets/b6f4c471-3927-41cc-9321-a471b90c584c" />
+<img width="537" height="460" alt="image" src="https://github.com/user-attachments/assets/e098e8af-ecd3-4f49-944a-aae05697b05b" />
+
 
 
 
