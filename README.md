@@ -1,6 +1,6 @@
 # ESP Vanguard
 
-The ESP Vanguard is a compact, USB-C mesh communication node driven by the ESP32-C3-WROOM-02-N4 and ESP-NOW protocol, serving as a cost-effective alternative to LoRa Meshtastic 915MHz. It delivers decentralized off-grid messaging with clean 0.96-inch SSD1315 OLED and navigation buttons, achieving peak efficiency at just $8 per assembled PCB.
+The ESP Vanguard is a compact, USB-C mesh communication node driven by the ESP32-C3-WROOM-02-N4 and ESP-NOW protocol, serving as a cost-effective alternative to LoRa Meshtastic 915MHz. It delivers decentralized off-grid messaging with clean 0.96-inch SSD1315 OLED and navigation buttons, achieving peak efficiency at just $9 per assembled PCB.
 
 ---
 
