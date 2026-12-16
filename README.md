@@ -26,7 +26,7 @@ Check out the complete [Bill of Materials](https://github.com/Wishlessme/ESP-Van
 ---
 
 ## PCB Renders & Gallery
-<img width="537" height="460" alt="image" src="https://github.com/user-attachments/assets/9a5e2140-9763-4b2c-adb8-1ad1e69f6bb" />
+<img width="529" height="456" alt="image" src="https://github.com/user-attachments/assets/6ab1b0cc-47dd-4aa9-a747-0498dffb91e5" />
 <img width="537" height="460" alt="image" src="https://github.com/user-attachments/assets/502a2d64-dc82-4895-8db0-23244f1ce486" />
 <img width="537" height="460" alt="image" src="https://github.com/user-attachments/assets/a5d9756c-8a5f-4307-bb6b-77ade269d414" />
 <img width="537" height="460" alt="image" src="https://github.com/user-attachments/assets/b6f4c471-3927-41cc-9321-a471b90c584c" />
